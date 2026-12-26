@@ -1,14 +1,41 @@
 {
-  "generatedAt": "2026-12-25T22:49:31.066Z",
+  "generatedAt": "2026-12-26T05:46:50.953Z",
   "items": [
+    {
+      "id": "11g0fhf",
+      "topic": "metals",
+      "title": "В Азербайджане прогнозируют возможный рост цен на золото и серебро в 2027 году - Media.az",
+      "description": "",
+      "source": "Media.az",
+      "date": 1798255800000,
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYVBKOWs2NHZoUGlRTG1OdHJIZGxINlI3ZDNOeDJ0TlFfWjRFTk5uWGxCUnl4YVlQYzhzREs5dEJxTFdZMlcwaWF0UUN3cnZ5M2R2RVBqQTJLUjhZLVloSkhyLU44ZWNVaGFjV1BqZkpVbUNkQlRneGpQX3dLbWNRZU15WWZ3LVZIVm9RS1FoYVpxSl9aT1hMMzlUanNScFJ0eHRIT0RDcEI2Zw?oc=5"
+    },
     {
       "id": "tl4crh",
       "topic": "currency",
       "title": "Официальные курсы валют на заданную дату, устанавливаемые ежедневно - Центральный Банк России",
       "description": "",
       "source": "Центральный Банк России",
-      "date": 1798231765000,
+      "date": 1798253624000,
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB1SW04LWJfZHRRdmttcThtZEVqLU1nMG4yX295NjE2OU1GMmxmTU5XVEdyWm1reHFqTUlNWTc3SW55OGM5TUswb012RUdLckt2?oc=5"
+    },
+    {
+      "id": "lmztyw",
+      "topic": "currency",
+      "title": "Рубль продолжает расти. Курсы доллара, евро и юаня на 26 декабря - Банки.ру",
+      "description": "",
+      "source": "Банки.ру",
+      "date": 1798250454000,
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1POTZXYUNhNF83cll6RDFlcWRYSk5qNjYtbHFlOVJRUUZaZFl4bTZkVWRuTE5paGFXMWJrZ28zd3dQMHdjOW1Od3RuSWRWcThCNzlJZF8tMA?oc=5"
+    },
+    {
+      "id": "ts8ww3",
+      "topic": "metals",
+      "title": "По прогнозам, в 2027 году серебро превзойдет золото в гонке драгоценных металлов. - Vietnam.vn",
+      "description": "",
+      "source": "Vietnam.vn",
+      "date": 1798242177000,
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYXB3bFM5OU9nVURfb0lKaG9VMmp5NElVTG9yM2ZqUFB2NTh3bFhPUjFlQnNtT1BFOFpXOXA0ZnhjRmdYcmlySW1DTDY3YnRSWFVZQWk2OEFXQnRTUjJKQUg1ZUU3NTZSVzB2WmNCZmpJQWREczI0a181TUdpb0QyUWk3SWphZlRMd2VzLVZoYmJlUQ?oc=5"
     },
     {
       "id": "sbbh82",
@@ -16,7 +43,7 @@
       "title": "Курс доллара снизился на 14 копеек, евро теряет 1 копейку :: PRO Валюту (16+) :: Новости - Арктик-ТВ",
       "description": "",
       "source": "Арктик-ТВ",
-      "date": 1798229700000,
+      "date": 1798230261000,
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNWhXZi12bGtza1RLbTZSemhleUJlRWY4aEUwZzFDTW5mcHhrbEY0YW04akxRcV9YSkZ5NDZpN1Q2SG4wdVJ4UkdBQ1hWOFlpY3NiWjhaVTZEb1BhOUMzaU5XZXdQVFJRekdvTXVoaE5pd0xxS29uVmxUdU40eDhGV2xMaTZHbkJRWC1VRHBlOFJWcndXTW9ZeHMzUjhwbWZkR0QwclZIMXpOcXgyV1I3WWdtYw?oc=5"
     },
     {
@@ -56,6 +83,24 @@
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1IaHpFS3hya1czRTNrbmJwSG1BcHN6RUhYODl4eDFlek5JOGMwWFdieExNcEVwZEpxRFN1NUZSNEplaTF3bjlrTUtfS0x1S0RZZ2ZZWUFMbw?oc=5"
     },
     {
+      "id": "4c1e7t",
+      "topic": "crypto",
+      "title": "Крупнейший банк России открыл всем клиентам доступ к торговле биткоином и эфиром - CoinDesk",
+      "description": "",
+      "source": "CoinDesk",
+      "date": 1798201800000,
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdjlDNG9NZ1gwbUNLTE1TTU1DN0RUWHZXTmo3VFlObUhCZTlGZVliMmQwLWdlU3hucGpkRUFacU1HSk81WDhldV9raEdaYXB2bnFVZ18yOGh1a1RuZnRyZDVKUHo2bERURThLZDZHeFM4ZkxLUF9HT2FoOTVMRzVwaEljWVZrcFY4cmVkT0RqTkNJZEdHR2FuaXgzRmJMUnlGU2pBNmR1aDVRendOV2lEcjJXZl9rRGUyUHN3c1FrTXlyVmxSSkpPRw?oc=5"
+    },
+    {
+      "id": "bl1ivz",
+      "topic": "economy",
+      "title": "«Деньги и кредит»: когда прогнозы нейросетей точнее и как влияют розничные инвесторы на российский рынок акций - Центральный Банк России",
+      "description": "",
+      "source": "Центральный Банк России",
+      "date": 1798194159000,
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzOERwYUc0OGxDc2tsSW5KeUZNX0FtWWM4blJKMlEyRnJjZzdpTHdKNUMzdkQzWWFVQVZDMjdybGQxSmJZV3dKSjN4ZXFPSEQtU1E?oc=5"
+    },
+    {
       "id": "1oerhf5",
       "topic": "metals",
       "title": "Как устроен рынок драгоценных металлов на Мосбирже и как на нем заработать - Marketpower.pro",
@@ -83,6 +128,15 @@
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1GdEVyQm05RGgzY3NFQVdsTVI4OTNObUs0ZHMzS3pBOG5ldzVuY1FYTG4tOW1wbUIzeEVHMDRQelZNLWtvVDlBaldaY29UZzJuUWxRUkdRZm9WbFN3NUMzX25GNnpNTlJ5bFdjU3RhNWhmZndsRWJyN29ZNA?oc=5"
     },
     {
+      "id": "2wykvi",
+      "topic": "crypto",
+      "title": "Почему биткоин в России дороже, чем на мировом рынке - TradingView",
+      "description": "",
+      "source": "TradingView",
+      "date": 1798180200000,
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5RZjk4RlNRcVdvQi1kc3FWbjV1N1Q1VWZsSjhRWlEtd1d3THplWnhoNDhSSGZDbU9wVkdVWUpFODBjakg3LWt3X2k0Q21FTTR0QjFsOURWWWNWWHNqOUlsVG5JLTZPS1g1QUJpZUVFTno?oc=5"
+    },
+    {
       "id": "1595apo",
       "topic": "economy",
       "title": "Высокая ставка и дорогая ипотека: что будет с рынком жилья в 2027 году - Smart-Lab",
@@ -101,15 +155,6 @@
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBlaXRnXzJrMl9DRjduM2NNVG5wUzNYY2ZyRzYzdmU5ZHVhM2UxMFhMSDZEXzRIeUllaVNRWUFINTVDVkVQZjNwb1FrOXhoaHRRelHSAVdBVV95cUxNSWdnVWFnbWlmQ00tVWwwbkN1dVgzTjNZWllrSGowOWxkbEVHNWhRREkyaFJBeGdyYWdZWFJTeE5wSWlMaDlSb2VmanFscVFxU1p1ZS1vSWc?oc=5"
     },
     {
-      "id": "bwkg6d",
-      "topic": "economy",
-      "title": "ЦБ пугает ростом «ключа»: поднимут ли банки Татарстана доходность депозитов в 2027 году - KazanFirst",
-      "description": "",
-      "source": "KazanFirst",
-      "date": 1798175250000,
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPc2QzU0MwcTlnRWszdGlsWVB3WWRoNUdaQ3padU1vOWExWVBUVHV6RkJPQ1dvdDVTUEdZTFdQSlhzeWpUWHViUXI3TThLRGEyOGhBcXZIa3dSa3UxWDRZYTdTeVI5UE1LdTdYV0RzZzJubGt4UnB2MFRSUl93d3N2VGhKSm9CTlA5ZmJGZnN2cXU0UlB3LXJNU3JBT2hKTlhNUUFmMU40WmlVZ3hE0gG0AUFVX3lxTFB5YlRhMUpjT3VOOVhQOUszcGxHVXNWRDBNY01VX0t3NVliLW9zVzRpTzEydUtuTFd3RW1kVzJhbXJYcFRFcEptWm1ZclZtekFHMkZ0NFY0M2M2MWFLeEJJQl9rSFlMNXQ4NFAwal9uLWt2aDVCNW5ydjhWTFJ6TExVMXRCLW44SGVtOVprWVpBY2g1UFhxbVJ0Y1VyM2lZMTdqNkFualN6bE55RWphMmN4d3VxbA?oc=5"
-    },
-    {
       "id": "e4zjzv",
       "topic": "economy",
       "title": "Ключевая ставка в 2027 году: 14% сохранят или повысят до 16% - Движение.ру",
@@ -117,15 +162,6 @@
       "source": "Движение.ру",
       "date": 1798171807000,
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdGFUS1MxbE1tRkUtSmhvd1lPa21DcUNzcnViQm92b0VOaGpWZ3RHT2dtcHk1aktqUHBFc2xzTmxjMEotRVNXQXk5Y0htWWtnaHdNb2VUdHVmRUlETk5TSFU5TUNRS1ZwemdDbG4zQnhxMEFEb0NnQ1JfT1lZU0Jpb3o3VzQyeV9wdTlTcFl1WFYtRFp1dVFZVk5hUnZ1ZlpBLVJtcl9sYnJCNmJQbk9R?oc=5"
-    },
-    {
-      "id": "10shwke",
-      "topic": "metals",
-      "title": "Sprott Inc: Валюта слабеет, золото вырастет в 2027 году - IDNFinancials",
-      "description": "",
-      "source": "IDNFinancials",
-      "date": 1798171200000,
-      "link": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxNVVBnaDRtSUpsbzBzZ0VvYWs2MWROTHBuUWlTUzJCMWZBcDVMQ09nQWllWVg1VFRtZ0tWWU55Zi1GeVlZMzJ6TFpDcmozVHlOYmxjS25KaWZNM0JieG9ndGNTUWFjWE1MWnlwb1NmQlJCLS1yNlpMMTBoZ1VhVlpSZVVfNjFjVzNNLXJ6NDI2LXh0VzBLZzZwYkd1M3VGcEx6UnJTMFhoa2dlVnRUTzVXcjRBMzRLdElYMWhMdnZBajhFVW9pMXRaUE1hRnhkSVBmaXYzVXh0Q0IyOXFjOVNFVmxfZmpGWjJqUGJnd0ZweWdGUHRaSUcwdW5XZEdxQ2pCbFRqeXFoMDRfZ05yT1AzZERIeTF6NXlwN3ZhN2gyVnRjT2F2SjZrcHhEa2ZlRDhSdXZyekJ6WkYwWU9NbllfTTRldjVBckcxRG5FOFlIVzZlZ3p3WGl2ZE95Y3F6UHc4SV81MjZvLVV6R3JNa2YwNEswVQ?oc=5"
     },
     {
       "id": "1utrsqr",
@@ -200,15 +236,6 @@
       "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1JOWFoaU45cjFiNkgyZk1IU2dSUFVXMW0yM0tQQjI3aUR3OGl4SUI5enVsN19HcEtSM1dGVkx6REpkTzBh0gFKQVVfeXFMTUZVUUllUGJqWFBRNHVHeHhJRG5ab29lS3ljNnh1cE9BOVFaQmlYcjBfempBX3FqUnpKc1ZoWVl5WlJuVlJMRm1RMEE?oc=5"
     },
     {
-      "id": "17l7nru",
-      "topic": "economy",
-      "title": "Годовая инфляция в Новосибирской области в ноябре замедлилась до 7% - Infopro54",
-      "description": "",
-      "source": "Infopro54",
-      "date": 1798111985000,
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPM3VkSnItdFg5bUFSeDVETUFDaTZzRG5NbHp6Q21UNWRkX01tYWhkVUI1NjdJZGp6R05Ha3E1WE4xRElVQzlYbnhHa2VyRkUtTGxWNTdiMXNIM0MzWUZydGVuRE1yM1JRQm9teUFvRmxZWHdndW81ZTFfRWQxV1NoUFlXS3VaY2xLUTJTVlNZMjE4OFpuSnEyT01nMm1OQQ?oc=5"
-    },
-    {
       "id": "pkal9v",
       "topic": "stocks",
       "title": "Утро в Нью-Йорке: биржа ждет новых сигналов - TradingView",
@@ -225,15 +252,6 @@
       "source": "Движение.ру",
       "date": 1798102415000,
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdVJFblVXTktHUkR0WEpIUzd3ZVFxU2FZa1VqeUtpMjkydmJHZzVoVVB4azhiYUVGTFlabGVwaFBPRnc1VW5wdjZpM1EwNFdVZ3dManJWT2ZfUTY1TUFCYmRzRE5BbkZPWXRmdFdrVG93ZmIyTFFBYWRlWGhpb0pKd3hGSmJ2dlhCdi1VN1JNaXNDSXRsbVJUR3pnT3l0NlNXdTlrTHk5cUlSelBDZWFkQzY0RUNfaGpMMjRZN1RGTGt4Q0l4?oc=5"
-    },
-    {
-      "id": "1aw2ao3",
-      "topic": "currency",
-      "title": "Курсы валют ЦБ РФ: курс рубля к доллару, евро, юаню, бел. рублю, сомони, сому и суму - ProFinance",
-      "description": "",
-      "source": "ProFinance",
-      "date": 1798099200000,
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNb0ZPOHYycmNzM3Z5cWY2ZlMwU0x5OFZ5dV9UZEhTRUZKNlE0blhTQndRZzkxdk9kTU1mN3Bkb0prajFCWWdESEx2ZE1qR3MwZnE1bDVoR2x4dWc3c2xfVVBTRXZRVmkxd2RoeWl6dzljSzZlcmpkZm5ZNF90TVRVVExJemFLamdHWVd6Zl9HRXU1ZTNwYjk2VUh4QldRaFlDcmwyVG1CWUl5RFpFekg2MXd4VTB1OUFUYmo4QUVtaVZyMU9sNWk0NXdubFhsUQ?oc=5"
     },
     {
       "id": "b68hzj",
@@ -371,15 +389,6 @@
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMk9RdXoxdUJKZ193WEdaWFNXTV94RDJGN29xOWNrSmZ5ekM4WmREQnhMdEZxTEhCUVBCVzJQV2dDeHVuWExXNjBiU3dmSVRPRnV6VHVEOFZBSDFlTzNWYmFRWlFlQ0NXeXBFVlRCZ2U0dXFMRWNpVU01YjZTbk0yRGNleEZBZFdXeFJpNURXQWk1Z29TR1JnVXFXcjhKREJmWkhQdmJCdnljdDZtRXk1OG13ZW5lRVhQYTdCTm5zVUtfdkF1dURv?oc=5"
     },
     {
-      "id": "16eme0z",
-      "topic": "crypto",
-      "title": "Анализ Strategy (MSTR): компания способна пережить обвал в ближайшей перспективе, но настоящее испытание ждёт её в 2027 году - CoinDesk",
-      "description": "",
-      "source": "CoinDesk",
-      "date": 1798004195000,
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTmRuR1dyNWhUZzdqRjFmMXNDb0VqdnJ2OEplMWljSmdlOWJ6bUNWX3pONE5Oc3I4M0lRQzYtVzM5Y3had0dFNlNGN2lRektKeXRDYkRRS3VvU0VMUHpEN05kYXoyYkhBV1pkM0pTSTJRNFJMd2M1a0ZQTkVDcHlNYjhIb2hVX1pNMU5QMG1lcXdySG5mcjFacTRIZ0RJcTROZkJKRW9rZTRpVUlQUEl4V0k5cGFFZnI0TzRCbFpvTzlRc1V1?oc=5"
-    },
-    {
       "id": "3qtqa4",
       "topic": "crypto",
       "title": "ZEC опередила BTC на последнем отскоке крипторынка, но это лишь половина истории - CoinDesk",
@@ -407,15 +416,6 @@
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE94TVBVYnhSMDdSeXNnNHVWVkhhU3M0VE00Y3NiQjhpbVo1bnQtYnAxdFBkb0h2SEhRcm0zelFnT01tX0Q0QUNOR2RRS0JhWm1ybVHSAUtBVV95cUxOX2llYWZlaFlXZ2xRSG5wZ2lBNDdLOWdGM0ptd1NjLVV4eXp6alQwWnBLTTdUcWZZaGtIVmpLNFNJTnZzbVdmN3Rzck0?oc=5"
     },
     {
-      "id": "44a6cb",
-      "topic": "metals",
-      "title": "После трех последовательных дней снижения цены на золото немного восстановились. - Vietnam.vn",
-      "description": "",
-      "source": "Vietnam.vn",
-      "date": 1797992467000,
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBnN2xQbnRPZzJ6OFhzZUp2NGVHSThkanBfTU04ZzhDMjBXeDFHWTdveXVPc181a1ZmNXJKRnJTVzZ6djFhRVpzR3pYdkQ1UlhKRVhiZUV6LUZET2Q1bWt3eHp0SnktMkJtN3YtTQ?oc=5"
-    },
-    {
       "id": "1yokn64",
       "topic": "currency",
       "title": "Курсы доллара, евро и юаня на 23 декабря - Банки.ру",
@@ -441,6 +441,15 @@
       "source": "Вёрстка",
       "date": 1797975697000,
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWm80TUcyNGpZYVZpOXY1aWMzVUxFdnBsc2oydGNORmVNbU5sUDdHN2U4cU1GVEZ6ZDg4NEVEbDRnSkpHa3hTcHk4R0ZzSTFXSnFFcDNaRVlna3k0TVptNTFhdXNrcFZRalJhYmdfUFZiVmU0RHJkV0JkeF9CT1hrZmRTRExsaGlkVXVTY3JScnNubXZRUmhfNVZLNmc4X0p6N3IyME4zZGFFVURfbUxSUHZlMmhSVGtLVWFLcnJYWmZhSXNWa1IwRHFHRlNtYXdrUENxclVB?oc=5"
+    },
+    {
+      "id": "170c13p",
+      "topic": "stocks",
+      "title": "При текущих темпах исхода компаний, в Великобритании скоро не будет \"значимого\" фондового рынка - ProFinance",
+      "description": "",
+      "source": "ProFinance",
+      "date": 1797964630000,
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSXBudko0c2lDaV9WUGJmVVg2cWthNml5enlBb3laWFcyS1hGTVJUTGtzX0plckZ1Z3F1RGllcFVNaWRPdzZYWmZOT3Z5OVhSbks3ZkJ0dnkwb0IzWndLTzdYNnoydzlSUkJTZkVpQW5JcFdydUZQanBuUVpLdG1OLUcwdGU1dlljZjQzcm1vejlWZGl0VGYtM09UWXNsNEhWa1E?oc=5"
     },
     {
       "id": "1h9izlk",
@@ -506,15 +515,6 @@
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qekJORlZReXBuOFpCVTIwX0F4d1RBeFRjUHg1NE9SQkZlQS14c0V0V2U1dUtnc3otd2xrdzJYeFdTNlZIaU5tTE9zUnNaZlRsZGtrMWp1OXVTSkR4blhGYm1MWVBlSU0?oc=5"
     },
     {
-      "id": "1fo9ltw",
-      "topic": "stocks",
-      "title": "Минфин предложил объединять голоса мелких акционеров на выборах в советы директоров - TKS.RU",
-      "description": "",
-      "source": "TKS.RU",
-      "date": 1797926400000,
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOYml6Vm5xTGlVR0VxNmViTC1TalpYdFJ5WWktei0wZVVKWVZiQmRJMnh4VTd5RFNDMVdzUlRQYldsZnViTi1tTVo1LUJmY0piZWluOHF3WVdMdDhEZXlkYl9LZ1J6Q2hoWjgxNGVRMjZZUVdfTlUxZEZudE9rMkoxLTI5SGl3czRNYW1Jd3NrQTBqbDRQc2ZweXVWeUg2MUVlbGREcEtYRG4ybUcwdUUzaTROUTVfU2t6V0FGUmJfeVhTQXNOMHZwNG9iN19RWlFUVmVB?oc=5"
-    },
-    {
       "id": "8mfgbb",
       "topic": "stocks",
       "title": "Южнокорейская Bitmax воспользовалась бумом покупок биткоина — теперь её акции взлетели на 30% на фоне планов продать все BTC - CoinDesk",
@@ -522,24 +522,6 @@
       "source": "CoinDesk",
       "date": 1797926126000,
       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbzZVU0JQNzZWTF9FclpZRlVrR0ZwR0dLNUk5N0praXg3RGNsM3IwQmU2SUNUOV9lR08zcTczV2N0YlpzMHdSMi1FaHRHNjNOYmxjb2JBRklXbTkwQWRieUNJNkxKb09uWE1QZGRtWVM3cXoyUk16V3lUck9tSk8yRE5sUGtRTGJ0WmVjZmV6NnlmekY3UnUybEhqSW5nNTFlSzk3dnNmWnJhSlNCWmhrM1dGMkFNX1VxV0xuaXdHQl94U3c4Mzl4T21GNGQ0V2tXR2p1WHVsLUg?oc=5"
-    },
-    {
-      "id": "ywgu48",
-      "topic": "crypto",
-      "title": "Один из первых покупателей Ethereum превратил $31 600 в $155 млн и впервые за шесть лет перевел ETH - CoinDesk",
-      "description": "",
-      "source": "CoinDesk",
-      "date": 1797921472000,
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZ0FBM1ZxYUNJTmNHMEdKdm0zcEpuNzliMDFWajBqa0F3eWxGdHNkZWZQcXVQTTRsRE9aUlRuNDdhOUtmRjNjWVF1TjViUHBzNUl3VXV1NFJRaFRYREV0RVZ0NElPdXdxZWtXNG51RkRCS2s0OUJXQlpCZDZZTEZuQ29keS1jWWtrV1RvT2s0YkdoT2Z2RWt2aGFsalQwNFpTeGNnd2VvOFM1WEhsakk1akhQaUd2eTFOWU1JM1NrMjRYSllRWXdLWg?oc=5"
-    },
-    {
-      "id": "1f1wt76",
-      "topic": "crypto",
-      "title": "Ралли биткоина застопорилось у отметки $45 500: что дальше с курсом? - CoinDesk",
-      "description": "",
-      "source": "CoinDesk",
-      "date": 1797916913000,
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaWJjMWN5dEFieVcxWFNpaFhEU05zM3k1TXlOYUl5dUxMUmxPSncyMUR3aXowcklObnlYZFNwX1JYbk9INzBlLW9PaFFWX1NZNWlib2FUN0Y3UWdZLXBoMXkzdjBVeEp4ZU1oWjNKai1oNGZONHh2Z0x2Uk15bjhZR1g4a1FHbGhYd3BleE12SU5nYUJzbm14Y3M1cm5KZm5DUzJyVUJBWlVwZUMxUWxPYlRHUmtkT1FsWFZ5VFFPSQ?oc=5"
     },
     {
       "id": "6434we",
@@ -569,6 +551,15 @@
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM0cxVmZpNkxWUlltbEFZMm5OazUwVUVHQXJOOG92Yk5mQzU0VDhHOHVCVFJfU1IxTWJYTUVaY3BVNmRLRmRpdXI3RzVDWjJtcnpUMUlhZHZhYjhpR3J5bXdfenFSRl9YWnpqOWp2dUFKNGVGRUk2U1QxY0w3N3VwR09jNmI2b2NCdTN2QWpNR3RuNWRQTU9xajYzVTNtRGsyTDFUd2JoaFhld3ZoaG90VGVEQXZ5Yjhp0gG-AUFVX3lxTE1RWFhPN0ZieFlma25BeWRlYVFsbFAtTDdQRkRzVFVEejNDQ05rZkVzMzRmTXY4Wm1NajFuQmtYcmk0OWg1WURqcmk0eko2TVZ0VkxkUG5Fd2lrZGhUU1laUTJKd2l1aTY5QWhvZUN1b1BqNjVTSUY1aDRYMFU0TGdPU2lBT0VEbGY5S2lWQlhSMktQVGtOMFRubGQ5c2RNTkRJRk9nLUI4Vm9QSzBwblBnYk5Ra2lnbzgwd1lzSUE?oc=5"
     },
     {
+      "id": "1yox29g",
+      "topic": "economy",
+      "title": "The Economist назвал самые успешные экономики 2026 года - The Tenge",
+      "description": "",
+      "source": "The Tenge",
+      "date": 1797865964000,
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1mRVdXODNsRlppbGtRQnl5Sm93TS1FdUZDZTBESE1QTkk0X0Z6QWVxelhzRl9STERFemtSdGdBQVZfZU9ZdDBVdUZrVThRSWZ1VElhUlhrLVI?oc=5"
+    },
+    {
       "id": "1vxthll",
       "topic": "currency",
       "title": "Рубль укрепляется к доллару и евро. ЦБ установил официальные курсы на 22 декабря - Банки.ру",
@@ -594,6 +585,15 @@
       "source": "TradingView",
       "date": 1797859629000,
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBoQ01UamN1UXhhYnZfZEtKWkJORkdOdVhkaTVNS1RuMkF5WmF6R3pTeUkxXzZUdFpveS0zUngtZTQ1NkdCT1Vid01ldGpZcjVTWHRkWEI3YmFMNlBmSFdvTDZ5Mmtrcjgy?oc=5"
+    },
+    {
+      "id": "1e2d71m",
+      "topic": "crypto",
+      "title": "Биткоин остается в боковике, а Ethereum привлек капитал в ETF — трейдер оценил сценарии движения рынка - Incrypted",
+      "description": "",
+      "source": "Incrypted",
+      "date": 1797852321000,
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONXJsM1JYUVdRVkcyWU05RHlpNGd6MEFSU2FhNDFnRDVVVDQxeTFVQTFIbGF3TlBldDlOVnZXU2FwdU5KdEx3YkIxR1NyS3pfTVNIYWJIcDhqREtDMC05NmtxRWVody05cFU5TnF0Z2NuREN3YkthekZIRTFqTVNwUWZkb3BZX19NTUdzcW1rd1dFemd0QnhDZUo5Mnd2b24yeGgtbjJBQ0FxS19yT2ZYUU9DRERmV1FxR2UwS19iZzZxVllqamc?oc=5"
     },
     {
       "id": "15zr5sj",
